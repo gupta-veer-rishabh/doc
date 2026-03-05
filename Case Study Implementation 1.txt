@@ -1,0 +1,72 @@
+Case Study Implementation
+==========================
+
+   
+Case study will based on Java full stack
+
+Technologies used in case study
+
+  Spring Microservices          	+		Angular			+ 	MySQL
+     
+	Back-End			+		Front-End		+	Database
+
+Mandatory Services 
+===================
+
+1. Eureka Server   (All Services must be registered in Eureka Server)
+2. Gateway API     (All services must be accessed only using Gate Way API port no)
+3. Registration Service
+4. Login Service  (This service must implement JWT Filter apart from username and password)
+xx.
+xx.
+xx.
+xx.
+xx.
+5. Payment Service
+
+Exception Handling : Wherever necessary appropriate message to be propagated to the end user
+==================
+
+Validations : All the fields used must be validated.
+=============
+
+Testcases must be written for all the services and must be passing successfully.
+=========
+Coding standards must be followed strictly.
+	Naming conventions, Indentation, comments
+
+Loggers must be implemented and Log file must be created during the execution of the case study
+
+UI must be uniform across multiple pages.
+Proper routing must be done to appropriate pages.
+Integration between the frontend and back end must be properly dealt with
+
+Each and every candidate must have the copy of entire case study.
+
+Evaluation will one on one .
+
+Proper technical knowledge on the case study is a must for all candidates.
+
+Duration of the case study
+==========================
+
+Back-End (Spring Microservices) - 5 days
+Front-End (Angular)		- 5 Days
+Including the integration, 
+Writing the Testcases           - 10 Days.
+
+
+Evaluation Parameters
+======================
+1. Requirement Understanding
+2. Design Diagrams(Use Case, Class Diagram , ER Diagram )	
+3. Completeness wrt Timelines as per requirements & Working demonstration / 
+	E2E demo of the chosen functionality.	
+    (Spring Boot + Spring REST + Microservices + Spring Data JPA +  MySQL + Angular )	
+4. Ability to apply concepts ( additional functionality asked to implement)	
+5. Coding Standards (Naming Conventions, Comments and Indentation) -- Clean coding Techniques
+6. AOP - Loggers ---------------> SLFJ -------> Logfile must be created and stored all the logs		
+7. JUnit + Mockito Testing -------------> Testcase must be written for all the services	
+8. Exception  Handling/ Data Validation in Spring Boot Application 	
+9. DevOps implementation(GIT + Maven/ Sonar Cube ) --->80%	
+10. Q & A (Viva Voce)
